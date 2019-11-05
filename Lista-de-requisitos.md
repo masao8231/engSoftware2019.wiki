@@ -1,6 +1,6 @@
 # Lista de requisitos
 
-
+O sistema que funcionará no sistema android, deverá atender os seguintes requisitos:
 
 * Facilitar e agilizar os usuários para o pagamento via cartão de crédito ou débito;
 * Otimizar e organizar o fluxo de caixa; 
