@@ -1,4 +1,7 @@
-# Escopo do projeto
+# Lista de requisitos
+
+
+
 * Facilitar e agilizar os usuários para o pagamento via cartão de crédito ou débito;
 * Otimizar e organizar o fluxo de caixa; 
 * Oferecer ao usuário controle de quanto ele tem em créditos disponíveis no cartão e uma prévia visualização do cardápio;
